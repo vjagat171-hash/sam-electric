@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/fac89609-ec97-4cf1-8a47-be980
 3. Run the app:
    `npm run dev`
 "# sam-electric" 
+"# sam-electric" 
